@@ -1,9 +1,9 @@
 /* Increment VERSION for every release, including changes to question data. */
-const VERSION = '0.8.2';
+const VERSION = '0.9.3';
 const PREFIX = 'shokaku-quiz-' + self.registration.scope + '-';
 const CACHE = PREFIX + VERSION;
 const FILES = [
-  'index.html', 'style.css', 'app.js', 'data/matsuri.js', 'data/news.js',
+  'index.html', 'style.css', 'app.js', 'data/matsuri.js', 'data/news.js', 'data/yoji.js', 'yoji-engine.js', 'data/kanyou.js', 'kanyou-engine.js',
   'manifest.json', 'pwa.js', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/apple-touch-icon.png'
 ];
