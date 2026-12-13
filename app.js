@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const TOTAL=30;
 const festivals=window.MATSURI;
-if(!Array.isArray(festivals)||!Array.isArray(window.SUPPLEMENT)||!Array.isArray(window.NEWS))throw new Error("STEP 7の問題データが不足しています。");
+if(!Array.isArray(festivals)||!Array.isArray(window.SUPPLEMENT)||!Array.isArray(window.NEWS)||!Array.isArray(window.SHOKUKAI))throw new Error("問題データが不足しています。");
 const news=window.NEWS;
 const name=f=>`${f.name}（${f.reading}）`;
 // A single, name-free description per festival for this round. The original
@@ -11,6 +11,9 @@ let quizPurposes=new Map();
 const full=f=>`${f.date}\n${quizPurposes.get(f.name)}`;
 // Display-only readings: keep question/answer data and scoring unchanged.
 const readingTerms = {
+ '職階':'しょっかい','祭主':'さいしゅ','少宮司':'しょうぐうじ','禰宜':'ねぎ','権禰宜':'ごんねぎ','宮掌':'ぐじょう／くじょう',
+ '黒田清子':'くろだ さやこ','池田厚子':'いけだ あつこ',
+ '黒田静子':'くろだ しずこ','黒田晴子':'くろだ はるこ','池田敦子':'いけだ あつこ','池田篤子':'いけだ あつこ',
  '神饌':'しんせん','奉幣':'ほうへい','勅使':'ちょくし','幣帛':'へいはく',
  '天照大御神':'あまてらすおおみかみ','皇大神宮':'こうたいじんぐう','豊受大神宮':'とようけだいじんぐう',
  '荒祭宮':'あらまつりのみや','内宮':'ないくう','外宮':'げくう',
@@ -168,9 +171,9 @@ function selectQuestions(pool,total,count){
 }
 function mixedPool(pool){
  const selected=[];
- for(const [category,quota] of [['annual',22],['sengu',4],['basic',4]]){
+ for(const [category,quota] of [['annual',16],['sengu',4],['basic',4],['shokukai',6]]){
   const items=pool.filter(q=>(q.category||'annual')===category);
-  const topics=shuffle(unique(items.map(q=>q.topic))).slice(0,quota);
+  const topics=category==='shokukai' ? [...shuffle(unique(items.filter(q=>q.group==='rank').map(q=>q.topic))).slice(0,4), '祭主：現任','祭主：前任'] : shuffle(unique(items.map(q=>q.topic))).slice(0,quota);
   if(topics.length<quota)return [];
   selected.push(...items.filter(q=>topics.includes(q.topic)));
  }
@@ -197,7 +200,7 @@ function topicFacts(q){
   if(schedule)values.push(schedule.replace(/^第63回の日程：/,''));
  }
  // Answers from all question formats for the same supplementary theme.
- if(!f)for(const item of window.SUPPLEMENT)if(item.topic===q.topic)values.push(item.answer);
+ if(!f)for(const item of [...window.SUPPLEMENT,...window.SHOKUKAI])if(item.topic===q.topic)values.push(item.answer);
  const facts={names:names.filter(Boolean).map(answerKey),values:new Set(values.filter(Boolean).flatMap(v=>answerKey(v).split('\n').map(x=>x.trim())).filter(Boolean))};
  factCache.set(q,facts);return facts;
 }
@@ -240,7 +243,8 @@ function makeQuestion(q,count,previous=null,prepared=null){
 function render(){const q=questions[pos];attempted=false;solved=false;$('mark').hidden=true;$('counter').textContent=`第 ${pos+1} 問 / ${TOTAL} 問`;$('progress').value=pos+1;$('type').textContent=q.type||'時事問題';$('question').textContent=(q.category==='yoji'||q.category==='kanyou')?q.question:withReadings(q.question);$('question').style.whiteSpace='pre-line';$('feedback').hidden=true;$('explanation').hidden=true;$('next').hidden=true;$('answers').replaceChildren();for(const opt of q.options){const button=document.createElement('button');button.type='button';button.className='answer';button.textContent=(q.category==='yoji'||q.category==='kanyou')?opt:withReadings(opt);button.addEventListener('click',()=>answer(button,opt));$('answers').append(button);}window.scrollTo(0,0);$('question').focus({preventScroll:true});}
 // Reading notes are display-only; never used as answer keys or distractors.
 function explanationText(q){
- if((q.category==='yoji'||q.category==='kanyou'))return '解説\n'+q.explanation;
+ if(q.category==='yoji'||q.category==='kanyou')return '解説\n'+q.explanation;
+ if(q.category==='shokukai')return withReadings('解説\n'+q.explanation);
  const notes=[];
  const raw=q.explanation;
  if(/大麻/.test(q.topic+' '+raw))notes.push('読み方：大麻（おおぬさ／たいま）。伊勢神宮崇敬会の会報では、オオヌサを正式な読み、タイマを通称と説明しています。神宮公式サイトでの神宮大麻や祭典名の読みは「たいま」です。');
@@ -252,7 +256,7 @@ function explanationText(q){
 }
 function answer(button,opt){if(solved||button.disabled)return;const q=questions[pos];const ok=opt===q.answer;mark(ok);const f=$('feedback');f.hidden=false;f.className=ok?'correct':'wrong';f.textContent=ok?'正解！':'不正解。もう一度選んでください。';if(!ok){attempted=true;button.disabled=true;button.classList.add('wrong');return;}solved=true;if(!attempted)score++;button.classList.add('correct');for(const b of $('answers').children)b.disabled=true;$('explanation').textContent=explanationText(q);$('explanation').hidden=false;$('next').textContent=pos===TOTAL-1?'結果を見る':'次の問題へ';$('next').hidden=false;}
 $('enter').addEventListener('click',()=>screen('start'));
-$('startQuiz').addEventListener('click',()=>{const mode=document.querySelector('input[name=mode]:checked').value;const count=Number(document.querySelector('input[name=count]:checked').value);if(mode==='yoji'||mode==='kanyou'){const label=mode==='yoji'?'四字熟語':'慣用句';let selected;try{selected=(mode==='yoji'?window.YojiQuiz:window.KanyouQuiz).generate(count);}catch(error){console.error(error);}if(!selected){alert(label+'の問題を作成できませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=label+'編';screen('quiz');render();return;}const pool=(mode==='matsuri'?[...bank(),...window.SUPPLEMENT]:news).filter(q=>wrongOptions(q,count)!==null);if(pool.length<TOTAL){alert('問題が30問に達していません。');return;}let selected=null;for(let i=0;i<100&&!selected;i++)selected=selectQuestions(mode==='matsuri'?mixedPool(pool):pool,TOTAL,count);if(!selected){alert('直前の問題がヒントにならない出題順を作れませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=mode==='matsuri'?'祭編':'時事編';screen('quiz');render();});
+$('startQuiz').addEventListener('click',()=>{const mode=document.querySelector('input[name=mode]:checked').value;const count=Number(document.querySelector('input[name=count]:checked').value);if(mode==='yoji'||mode==='kanyou'){const label=mode==='yoji'?'四字熟語':'慣用句';let selected;try{selected=(mode==='yoji'?window.YojiQuiz:window.KanyouQuiz).generate(count);}catch(error){console.error(error);}if(!selected){alert(label+'の問題を作成できませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=label+'編';screen('quiz');render();return;}const pool=(mode==='matsuri'?[...bank(),...window.SUPPLEMENT,...window.SHOKUKAI]:news).filter(q=>wrongOptions(q,count)!==null);if(pool.length<TOTAL){alert('問題が30問に達していません。');return;}let selected=null;for(let i=0;i<100&&!selected;i++)selected=selectQuestions(mode==='matsuri'?mixedPool(pool):pool,TOTAL,count);if(!selected){alert('直前の問題がヒントにならない出題順を作れませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=mode==='matsuri'?'祭編':'時事編';screen('quiz');render();});
 $('next').addEventListener('click',()=>{if(!solved)return;if(pos===TOTAL-1){$('score').textContent=score;$('rate').textContent=`一発正解率 ${Math.round(score/TOTAL*100)}%`;$('mark').hidden=true;screen('result');}else{pos++;render();}});
 $('retry').addEventListener('click',()=>screen('start'));
 // 時事編の学習形式が決まるまで選択不可。

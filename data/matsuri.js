@@ -480,3 +480,533 @@ window.SUPPLEMENT = [
     "source": "https://www.isejingu.or.jp/sengu/the63rd/about.html"
   }
 ];
+
+// 神宮の職階・祭主：基礎学習用。2026-12-13確認。
+// 宮掌の読み：東京都神社庁「ぐじょう」、百科事典「くじょう」。
+// https://kotobank.jp/word/%E7%A5%9E%E5%AE%AE-81520
+// 氏名問題の誤答には、現任・前任以外の歴代祭主名ではなく表記違いを使用。
+window.SHOKUKAI = [
+  {
+    "topic": "職階：祭主",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、大宮司の一つ上はどれですか？",
+    "answer": "祭主",
+    "wrong": [
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "祭主（さいしゅ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：祭主",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の序列",
+    "question": "神宮の祭祀を司る6職のうち、上から1番目の職名はどれですか？",
+    "answer": "祭主",
+    "wrong": [
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "祭主（さいしゅ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：大宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、少宮司の一つ上はどれですか？",
+    "answer": "大宮司",
+    "wrong": [
+      "祭主",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "大宮司（だいぐうじ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：大宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の序列",
+    "question": "神宮の祭祀を司る6職のうち、上から2番目の職名はどれですか？",
+    "answer": "大宮司",
+    "wrong": [
+      "祭主",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "大宮司（だいぐうじ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：大宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、祭主の一つ下はどれですか？",
+    "answer": "大宮司",
+    "wrong": [
+      "祭主",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "大宮司（だいぐうじ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：少宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、禰宜の一つ上はどれですか？",
+    "answer": "少宮司",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "少宮司（しょうぐうじ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：少宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の序列",
+    "question": "神宮の祭祀を司る6職のうち、上から3番目の職名はどれですか？",
+    "answer": "少宮司",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "少宮司（しょうぐうじ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：少宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、大宮司の一つ下はどれですか？",
+    "answer": "少宮司",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "少宮司（しょうぐうじ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：禰宜",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、権禰宜の一つ上はどれですか？",
+    "answer": "禰宜",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "禰宜（ねぎ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：禰宜",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の序列",
+    "question": "神宮の祭祀を司る6職のうち、上から4番目の職名はどれですか？",
+    "answer": "禰宜",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "禰宜（ねぎ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：禰宜",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、少宮司の一つ下はどれですか？",
+    "answer": "禰宜",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "禰宜（ねぎ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：権禰宜",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、宮掌の一つ上はどれですか？",
+    "answer": "権禰宜",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "宮掌"
+    ],
+    "explanation": "権禰宜（ごんねぎ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：権禰宜",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の序列",
+    "question": "神宮の祭祀を司る6職のうち、上から5番目の職名はどれですか？",
+    "answer": "権禰宜",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "宮掌"
+    ],
+    "explanation": "権禰宜（ごんねぎ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：権禰宜",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、禰宜の一つ下はどれですか？",
+    "answer": "権禰宜",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "宮掌"
+    ],
+    "explanation": "権禰宜（ごんねぎ）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：宮掌",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の序列",
+    "question": "神宮の6職のうち、最も下位の職名はどれですか？",
+    "answer": "宮掌",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "権禰宜"
+    ],
+    "explanation": "宮掌（ぐじょう／くじょう）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：宮掌",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の序列",
+    "question": "神宮の祭祀を司る6職のうち、上から6番目の職名はどれですか？",
+    "answer": "宮掌",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "権禰宜"
+    ],
+    "explanation": "宮掌（ぐじょう／くじょう）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：宮掌",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の上下関係",
+    "question": "神宮の職階で、権禰宜の一つ下はどれですか？",
+    "answer": "宮掌",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "権禰宜"
+    ],
+    "explanation": "宮掌（ぐじょう／くじょう）。神宮の職階は上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：祭主",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職階の並べ替え",
+    "question": "神宮の6職の職階を上位から正しく並べたものはどれですか？",
+    "answer": "祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌",
+    "wrong": [
+      "大宮司 → 祭主 → 少宮司 → 禰宜 → 権禰宜 → 宮掌",
+      "祭主 → 大宮司 → 禰宜 → 少宮司 → 権禰宜 → 宮掌",
+      "祭主 → 大宮司 → 少宮司 → 禰宜 → 宮掌 → 権禰宜",
+      "祭主 → 少宮司 → 大宮司 → 禰宜 → 権禰宜 → 宮掌"
+    ],
+    "explanation": "上位から 祭主 → 大宮司 → 少宮司 → 禰宜 → 権禰宜 → 宮掌 の順です。",
+    "source": "https://mamechishiki.tokyo/?p=776"
+  },
+  {
+    "topic": "職階：祭主",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職務の基礎知識",
+    "question": "天皇陛下に代わって神宮の祭祀に奉仕する職はどれですか？",
+    "answer": "祭主",
+    "wrong": [
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "祭主（さいしゅ）：天皇陛下に代わり、神宮の祭祀に奉仕する職。",
+    "source": "https://isejingumagatamakai.or.jp/isejingu/"
+  },
+  {
+    "topic": "職階：祭主",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職務の基礎知識",
+    "question": "天皇陛下の御代理として神宮の祭典に奉仕する職名はどれですか？",
+    "answer": "祭主",
+    "wrong": [
+      "大宮司",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "祭主（さいしゅ）：天皇陛下に代わり、神宮の祭祀に奉仕する職。",
+    "source": "https://isejingumagatamakai.or.jp/isejingu/"
+  },
+  {
+    "topic": "職階：大宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職務の基礎知識",
+    "question": "神宮を代表し、祭祀や運営を統括する職はどれですか？",
+    "answer": "大宮司",
+    "wrong": [
+      "祭主",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "大宮司（だいぐうじ）：神宮を代表し、祭祀や運営を統括する職。",
+    "source": "https://kotobank.jp/word/%E5%A4%A7%E5%AE%AE%E5%8F%B8-91022"
+  },
+  {
+    "topic": "職階：大宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職務の基礎知識",
+    "question": "神宮司庁の事務を統括し、神宮を代表する職名はどれですか？",
+    "answer": "大宮司",
+    "wrong": [
+      "祭主",
+      "少宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "大宮司（だいぐうじ）：神宮を代表し、祭祀や運営を統括する職。",
+    "source": "https://kotobank.jp/word/%E5%A4%A7%E5%AE%AE%E5%8F%B8-91022"
+  },
+  {
+    "topic": "職階：少宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職務の基礎知識",
+    "question": "神宮で大宮司を補佐する職はどれですか？",
+    "answer": "少宮司",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "少宮司（しょうぐうじ）：大宮司を補佐する職。",
+    "source": "https://kotobank.jp/word/%E5%B0%91%E5%AE%AE%E5%8F%B8-531214"
+  },
+  {
+    "topic": "職階：少宮司",
+    "category": "shokukai",
+    "group": "rank",
+    "type": "職務の基礎知識",
+    "question": "大宮司の次の職階にあり、その職務を補佐する職名はどれですか？",
+    "answer": "少宮司",
+    "wrong": [
+      "祭主",
+      "大宮司",
+      "禰宜",
+      "権禰宜",
+      "宮掌"
+    ],
+    "explanation": "少宮司（しょうぐうじ）：大宮司を補佐する職。",
+    "source": "https://kotobank.jp/word/%E5%B0%91%E5%AE%AE%E5%8F%B8-531214"
+  },
+  {
+    "topic": "祭主：現任",
+    "category": "shokukai",
+    "group": "current",
+    "type": "祭主の氏名",
+    "question": "現任の神宮祭主の氏名として正しいものはどれですか？（2026年12月現在）",
+    "answer": "黒田清子",
+    "wrong": [
+      "池田厚子",
+      "黒田静子",
+      "黒田晴子",
+      "池田敦子",
+      "池田篤子"
+    ],
+    "explanation": "黒田清子（くろだ さやこ）様。2017年（平成29年）に神宮祭主に就任。",
+    "source": "https://iseshima.keizai.biz/headline/2860/"
+  },
+  {
+    "topic": "祭主：現任",
+    "category": "shokukai",
+    "group": "current",
+    "type": "祭主の基礎知識",
+    "question": "上皇陛下の第一皇女で、2017年に神宮祭主に就任された方はどなたですか？",
+    "answer": "黒田清子",
+    "wrong": [
+      "池田厚子",
+      "黒田静子",
+      "黒田晴子",
+      "池田敦子",
+      "池田篤子"
+    ],
+    "explanation": "黒田清子（くろだ さやこ）様。2017年（平成29年）に神宮祭主に就任。",
+    "source": "https://www.kunaicho.go.jp/learn/about/kosei/motokozoku.html"
+  },
+  {
+    "topic": "祭主：現任",
+    "category": "shokukai",
+    "group": "current",
+    "type": "祭主の基礎知識",
+    "question": "黒田清子様は、どなたの皇女ですか？",
+    "answer": "上皇陛下",
+    "wrong": [
+      "昭和天皇",
+      "大正天皇",
+      "明治天皇",
+      "現在の天皇陛下"
+    ],
+    "explanation": "黒田清子（くろだ さやこ）様は上皇陛下の第一皇女。",
+    "source": "https://www.kunaicho.go.jp/learn/about/kosei/motokozoku.html"
+  },
+  {
+    "topic": "祭主：前任",
+    "category": "shokukai",
+    "group": "previous",
+    "type": "祭主の氏名",
+    "question": "前任の神宮祭主の氏名として正しいものはどれですか？",
+    "answer": "池田厚子",
+    "wrong": [
+      "黒田清子",
+      "黒田静子",
+      "黒田晴子",
+      "池田敦子",
+      "池田篤子"
+    ],
+    "explanation": "池田厚子（いけだ あつこ）様。黒田清子様の前任の神宮祭主。",
+    "source": "https://iseshima.keizai.biz/headline/2860/"
+  },
+  {
+    "topic": "祭主：前任",
+    "category": "shokukai",
+    "group": "previous",
+    "type": "祭主の基礎知識",
+    "question": "昭和天皇の第四皇女で、現任の神宮祭主の前任を務めた方はどなたですか？",
+    "answer": "池田厚子",
+    "wrong": [
+      "黒田清子",
+      "黒田静子",
+      "黒田晴子",
+      "池田敦子",
+      "池田篤子"
+    ],
+    "explanation": "池田厚子（いけだ あつこ）様。黒田清子様の前任の神宮祭主。",
+    "source": "https://www.kunaicho.go.jp/learn/about/kosei/motokozoku.html"
+  },
+  {
+    "topic": "祭主：前任",
+    "category": "shokukai",
+    "group": "previous",
+    "type": "祭主の基礎知識",
+    "question": "池田厚子様は、どなたの皇女ですか？",
+    "answer": "昭和天皇",
+    "wrong": [
+      "上皇陛下",
+      "大正天皇",
+      "明治天皇",
+      "現在の天皇陛下"
+    ],
+    "explanation": "池田厚子（いけだ あつこ）様は昭和天皇の第四皇女。",
+    "source": "https://www.kunaicho.go.jp/learn/about/kosei/motokozoku.html"
+  },
+  {
+    "topic": "祭主：現任",
+    "category": "shokukai",
+    "group": "current",
+    "type": "祭主の就任年",
+    "question": "黒田清子様が神宮祭主に就任されたのは何年ですか？",
+    "answer": "2017年（平成29年）",
+    "wrong": [
+      "2013年（平成25年）",
+      "2015年（平成27年）",
+      "2018年（平成30年）",
+      "2019年（令和元年）"
+    ],
+    "explanation": "黒田清子（くろだ さやこ）様は2017年（平成29年）6月19日付で神宮祭主に就任されました。",
+    "source": "https://iseshima.keizai.biz/headline/2860/"
+  }
+];
