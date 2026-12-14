@@ -1685,385 +1685,9 @@ window.NEWS = [
     "recent": true
   },
   {
-    "id": "N096",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "2025年から関連祭典が始まった神宮式年遷宮は第何回？",
-    "answer": "第63回",
-    "wrong": [
-      "第60回",
-      "第61回",
-      "第62回",
-      "第64回"
-    ],
-    "explanation": "式年遷宮は原則20年ごとに社殿を新しくし、御装束神宝も新調して大御神にお遷りいただく大祭。第63回は2025年から関連祭典が始まった。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N097",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "第63回神宮式年遷宮の遷御（せんぎょ）は何年の予定？",
-    "answer": "2033年（令和15年）",
-    "wrong": [
-      "2027年",
-      "2030年",
-      "2035年",
-      "2043年"
-    ],
-    "explanation": "遷御は大御神に新しい御社殿へお遷りいただく儀式。長年にわたる準備の中心となる儀式で、第63回は2033年秋を予定する。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N098",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "神宮式年遷宮の原則的な間隔は？",
-    "answer": "20年",
-    "wrong": [
-      "10年",
-      "15年",
-      "25年",
-      "30年"
-    ],
-    "explanation": "式年とは定められた年のこと。社殿や御装束神宝を新調することにより、祭祀と造営・工芸の技術を次の世代へ継承する。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N099",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "第63回神宮式年遷宮の準備のため、2024年に天皇陛下から賜ったものは？",
-    "answer": "御聴許（ごちょうきょ）",
-    "wrong": [
-      "御即位",
-      "御退位",
-      "御成年",
-      "御訪問"
-    ],
-    "explanation": "御聴許とは、お聞き入れになり、お許しになること。式年遷宮の準備に関する天皇陛下のお許しを賜ったことを指す。",
-    "source": "https://www.mie-jinjachou.page/神宮式年遷宮とは",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N100",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "第63回神宮式年遷宮の関連祭典が始まった年は？",
-    "answer": "2025年",
-    "wrong": [
-      "2023年",
-      "2024年",
-      "2026年",
-      "2027年"
-    ],
-    "explanation": "2025年に山口祭や御杣始祭などが始まった。御用材の伐採、運搬、造営などを経て、2033年の遷御を迎える予定。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N101",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "山口祭",
-    "series": "遷宮",
-    "question": "2025年の遷宮関連祭典で、御用材（ごようざい）を伐り出すに先立ち山の神を祭る祭典は？",
-    "answer": "山口祭",
-    "wrong": [
-      "御船代祭",
-      "鎮地祭",
-      "木造始祭",
-      "上棟祭"
-    ],
-    "explanation": "山口祭（やまぐちさい）は、御用材の伐採に先立ち山の神を祭り、造営に必要な木材の調達などが無事に進むことを祈る祭典。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N102",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御杣始祭",
-    "series": "遷宮",
-    "question": "2025年に行われた、御用材（ごようざい）の伐採を始める祭典は？",
-    "answer": "御杣始祭",
-    "wrong": [
-      "木造始祭",
-      "鎮地祭",
-      "御木曳初式",
-      "御白石持行事（おしらいしもちぎょうじ）"
-    ],
-    "explanation": "御杣始祭（みそまはじめさい）は、御杣山で御用材の伐採を始める祭典。御杣山とは神宮の御用材を伐り出す山のこと。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N103",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御杣山",
-    "series": "遷宮",
-    "question": "第63回式年遷宮の御杣山の一つである木曽谷国有林がある県は？",
-    "answer": "長野県",
-    "wrong": [
-      "三重県",
-      "滋賀県",
-      "静岡県",
-      "福井県"
-    ],
-    "explanation": "御杣山（みそまやま）は神宮の式年遷宮に用いる木材を伐り出す山。木曽谷国有林は長野県木曽郡上松町にある。",
-    "source": "https://www.mie-jinjachou.page/神宮式年遷宮とは",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N104",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御杣山",
-    "series": "遷宮",
-    "question": "第63回式年遷宮の御杣山の一つである裏木曽国有林がある県は？",
-    "answer": "岐阜県",
-    "wrong": [
-      "愛知県",
-      "富山県",
-      "京都府",
-      "和歌山県"
-    ],
-    "explanation": "裏木曽国有林は岐阜県中津川市付知町にある。御杣山（みそまやま）とは、式年遷宮の御用材を伐り出す山のこと。",
-    "source": "https://www.mie-jinjachou.page/神宮式年遷宮とは",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N105",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御木曳",
-    "series": "遷宮",
-    "question": "2026年に第一次が行われた、御用材（ごようざい）を神域に曳き入れる行事は？",
-    "answer": "御木曳行事",
-    "wrong": [
-      "御白石持行事（おしらいしもちぎょうじ）",
-      "鎮地祭",
-      "上棟祭",
-      "遷御の儀"
-    ],
-    "explanation": "御木曳行事（おきひきぎょうじ）は、式年遷宮に使う御用材を人々が神域へ曳き入れる行事。伊勢の住民や全国の崇敬者が奉仕する。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/uexw5jy4.html",
-    "checked": "2026-12-14",
-    "recent": true,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N106",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御木曳",
-    "series": "遷宮",
-    "question": "第63回式年遷宮の第二次御木曳行事は何年の予定？",
-    "answer": "2027年",
-    "wrong": [
-      "2028年",
-      "2029年",
-      "2030年",
-      "2033年"
-    ],
-    "explanation": "御木曳行事は御用材を神域へ曳き入れる行事。2026年の第一次に続き、第二次は2027年に予定されている。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N107",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御木曳",
-    "series": "遷宮",
-    "question": "御木曳行事で内宮へ御用材（ごようざい）を運ぶ伝統的な方法は？",
-    "answer": "川曳",
-    "wrong": [
-      "陸曳",
-      "海曳",
-      "空曳",
-      "浜曳"
-    ],
-    "explanation": "川曳（かわびき）は、御用材を五十鈴川の流れを利用して内宮へ運び入れる伝統的な方法。外宮へは陸曳で運ぶ。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N108",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御木曳",
-    "series": "遷宮",
-    "question": "御木曳行事で外宮へ御用材（ごようざい）を運ぶ伝統的な方法は？",
-    "answer": "陸曳",
-    "wrong": [
-      "川曳",
-      "海曳",
-      "空曳",
-      "浜曳"
-    ],
-    "explanation": "陸曳（おかびき）は、御用材を陸路で外宮へ曳き入れる伝統的な方法。内宮へは五十鈴川を使う川曳で運ぶ。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N109",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御木曳初式",
-    "series": "遷宮",
-    "question": "2026年4月に行われた、御正宮の重要な御料材（ごりょうざい）を曳き入れる行事は？",
-    "answer": "御木曳初式",
-    "wrong": [
-      "御杣始祭",
-      "木造始祭",
-      "御船代祭",
-      "川原大祓"
-    ],
-    "explanation": "御木曳初式（おきひきぞめしき）は、御木曳行事に先立ち、御正宮の重要な御料材を曳き入れる行事。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/uexw5jy4.html",
-    "checked": "2026-12-14",
-    "recent": true,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N110",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "木造始祭",
-    "series": "遷宮",
-    "question": "2026年4月に行われた、御造営工事を始める際の祭典は？",
-    "answer": "木造始祭",
-    "wrong": [
-      "御杣始祭",
-      "山口祭",
-      "御船代祭",
-      "御白石持行事（おしらいしもちぎょうじ）"
-    ],
-    "explanation": "木造始祭（こづくりはじめさい）は、御造営に関わる木材の加工を始めるに当たり、工事の無事を祈る祭典。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/uexw5jy4.html",
-    "checked": "2026-12-14",
-    "recent": true,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N111",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "式年遷宮で新しい社殿の敷地に白石を奉納する行事は？",
-    "answer": "御白石持行事（おしらいしもちぎょうじ）",
-    "wrong": [
-      "御木曳行事",
-      "御杣始祭",
-      "川原大祓",
-      "山口祭"
-    ],
-    "explanation": "御白石持行事は、新しい御敷地へ白石を運び、奉納する行事。御木曳行事と同様に地域の人々や崇敬者が奉仕する。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N112",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "式年遷宮の最も重要な儀式で、大御神を新宮へお遷しすることは？",
-    "answer": "遷御（せんぎょ）",
-    "wrong": [
-      "奉幣",
-      "修祓",
-      "奉告",
-      "上棟"
-    ],
-    "explanation": "遷御は新しく造営された御社殿へ大御神にお遷りいただく、式年遷宮の中心的な儀式。第63回は2033年秋の予定。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false,
-    "explanation_source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "explanation_checked": "2026-12-15"
-  },
-  {
-    "id": "N113",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "遷宮",
-    "series": "遷宮",
-    "question": "2013年に行われた前回の式年遷宮は第何回？",
-    "answer": "第62回",
-    "wrong": [
-      "第59回",
-      "第60回",
-      "第61回",
-      "第63回"
-    ],
-    "explanation": "2025年から次の遷宮関連祭典が始まった。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/schedule.html",
-    "checked": "2026-12-14",
-    "recent": false
-  },
-  {
     "id": "N114",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室訪問:ラオス",
     "series": "皇室",
     "question": "愛子内親王（あいこないしんのう）殿下が2025年に初めて外国公式訪問された国は？",
@@ -2082,7 +1706,7 @@ window.NEWS = [
   {
     "id": "N115",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室訪問:モンゴル",
     "series": "皇室",
     "question": "2025年7月に天皇皇后両陛下が公式訪問された国は？",
@@ -2101,7 +1725,7 @@ window.NEWS = [
   {
     "id": "N116",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室訪問:オランダとベルギー",
     "series": "皇室",
     "question": "2026年6月に天皇皇后両陛下が御訪問された二か国は？",
@@ -2120,7 +1744,7 @@ window.NEWS = [
   {
     "id": "N117",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室訪問:ブラジル",
     "series": "皇室",
     "question": "佳子内親王（かこないしんのう）殿下が2025年6月に御訪問された南米の国は？",
@@ -2139,7 +1763,7 @@ window.NEWS = [
   {
     "id": "N118",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室訪問:英国",
     "series": "皇室",
     "question": "2024年6月に天皇皇后両陛下が御訪問された欧州の国は？",
@@ -2158,7 +1782,7 @@ window.NEWS = [
   {
     "id": "N119",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室訪問:トルコ",
     "series": "皇室",
     "question": "2024年に秋篠宮皇嗣（あきしののみやこうし）同妃両殿下が外交関係樹立100周年に際し御訪問された国は？",
@@ -2177,7 +1801,7 @@ window.NEWS = [
   {
     "id": "N120",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "悠仁",
     "series": "皇室",
     "question": "悠仁親王（ひさひとしんのう）殿下が成年式を迎えられた年は？",
@@ -2196,7 +1820,7 @@ window.NEWS = [
   {
     "id": "N121",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "悠仁",
     "series": "皇室",
     "question": "悠仁親王（ひさひとしんのう）殿下が2024年に成年となられた年齢は？",
@@ -2215,7 +1839,7 @@ window.NEWS = [
   {
     "id": "N122",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "悠仁",
     "series": "皇室",
     "question": "2025年の悠仁親王（ひさひとしんのう）殿下の成年式で、冠を着用される中心的な儀式は？",
@@ -2234,7 +1858,7 @@ window.NEWS = [
   {
     "id": "N123",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室",
     "series": "皇室",
     "question": "令和の天皇陛下の御名は？",
@@ -2251,7 +1875,7 @@ window.NEWS = [
   {
     "id": "N124",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室",
     "series": "皇室",
     "question": "天皇皇后両陛下の御長女は？",
@@ -2268,7 +1892,7 @@ window.NEWS = [
   {
     "id": "N125",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "皇室",
     "series": "皇室",
     "question": "皇室に関する事務を担当する国の機関は？",
@@ -2285,7 +1909,7 @@ window.NEWS = [
   {
     "id": "N126",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "2026年に開催から10周年を迎えた三重県のG7首脳会議は？",
@@ -2304,7 +1928,7 @@ window.NEWS = [
   {
     "id": "N127",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "2016年の伊勢志摩サミットの主会場があった島は？",
@@ -2321,7 +1945,7 @@ window.NEWS = [
   {
     "id": "N128",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "F1日本グランプリの開催地として知られる三重県の市は？",
@@ -2338,7 +1962,7 @@ window.NEWS = [
   {
     "id": "N129",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "伊勢志摩サミット開催10周年の2026年、伊勢高柳商店街で開かれた伊勢志摩SAKEサミットが紹介した主な特産品は？",
@@ -2357,7 +1981,7 @@ window.NEWS = [
   {
     "id": "N130",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "伊勢志摩を代表する、海女漁や真珠養殖で知られる湾は？",
@@ -2374,7 +1998,7 @@ window.NEWS = [
   {
     "id": "N131",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "三重県南部にも広がる世界文化遺産「紀伊山地の霊場と参詣道」の参詣道は？",
@@ -2389,45 +2013,9 @@ window.NEWS = [
     "recent": false
   },
   {
-    "id": "N132",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "御木曳",
-    "series": "遷宮",
-    "question": "2026年の第一次御木曳行事に地元の旧神領民とともに参加した全国の崇敬者の呼び名は？",
-    "answer": "特別神領民（とくべつしんりょうみん）",
-    "wrong": [
-      "氏子総代",
-      "勅使",
-      "宮司",
-      "祭主"
-    ],
-    "explanation": "地元の旧神領民とともに御木曳行事へ奉仕する全国の崇敬者。地域外の人々も式年遷宮の伝統行事に参加する仕組みである。",
-    "source": "https://www.isejingu.or.jp/sengu/the63rd/uexw5jy4.html",
-    "checked": "2026-12-14",
-    "recent": true
-  },
-  {
-    "id": "N133",
-    "category": "news",
-    "type": "神宮・皇室・三重県",
-    "topic": "三重",
-    "series": "三重",
-    "question": "伊勢神宮の内宮の入口に架かる橋は？",
-    "answer": "宇治橋",
-    "wrong": [
-      "瀬田の唐橋",
-      "錦帯橋",
-      "日本橋",
-      "渡月橋"
-    ],
-    "explanation": "五十鈴川（いすずがわ）に架かる橋。",
-    "recent": false
-  },
-  {
     "id": "N134",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "三重県の県庁所在地は？",
@@ -2444,7 +2032,7 @@ window.NEWS = [
   {
     "id": "N135",
     "category": "news",
-    "type": "神宮・皇室・三重県",
+    "type": "皇室・三重県",
     "topic": "三重",
     "series": "三重",
     "question": "伊勢志摩サミットの会場となった賢島（かしこじま）が属する市は？",

@@ -472,7 +472,7 @@ function mixedPool(pool){
  return selected;
 }
 // 時事編：固定の分野配分とランダム抽出。前問の答えがヒントにならないようにする。
-const NEWS_QUOTAS = [['国内・社会',5],['国際情勢',4],['政治・経済',5],['神宮・皇室・三重県',6],['スポーツ',4],['IT・デジタル',4],['科学・文化',2]];
+const NEWS_QUOTAS = [['国内・社会',6],['国際情勢',5],['政治・経済',5],['皇室・三重県',4],['スポーツ',4],['IT・デジタル',4],['科学・文化',2]];
 function newsKey(s){return String(s||'').normalize('NFKC').replace(/\([ぁ-ゖー・／\/\s]+\)/g,'').trim();}
 function newsContains(text,value){const v=newsKey(value);return v.length>=3&&newsKey(text).includes(v);}
 function generateNews(count){
