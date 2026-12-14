@@ -1,5 +1,5 @@
 /* Increment VERSION for every release, including changes to question data. */
-const VERSION = '0.9.5';
+const VERSION = '0.9.6c';
 const PREFIX = 'shokaku-quiz-' + self.registration.scope + '-';
 const CACHE = PREFIX + VERSION;
 const FILES = [

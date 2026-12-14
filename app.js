@@ -35,6 +35,298 @@ function withReadings(value){return value.replace(readingPattern,(word,index,ori
  if (/^[（(][ぁ-ゖー・／\s]+[）)]/.test(original.slice(index+word.length)))return word;
  return `${word}（${readingTerms[word]}）`;
 });}
+
+// News-only display readings. Raw question data and answer matching remain unchanged.
+const newsReadingTerms={...readingTerms,...{
+ "Anthropic": "アンソロピック",
+ "Claude": "クロード",
+ "OpenAI": "オープンエーアイ",
+ "ChatGPT": "チャットジーピーティー",
+ "Gemini": "ジェミニ",
+ "Grok": "グロック",
+ "xAI": "エックスエーアイ",
+ "SpaceX": "スペースエックス",
+ "Starlink": "スターリンク",
+ "Twitter": "ツイッター",
+ "X": "エックス",
+ "Threads": "スレッズ",
+ "Instagram": "インスタグラム",
+ "TikTok": "ティックトック",
+ "Discord": "ディスコード",
+ "iCloud": "アイクラウド",
+ "Google Drive": "グーグルドライブ",
+ "OneDrive": "ワンドライブ",
+ "Bluetooth": "ブルートゥース",
+ "Google": "グーグル",
+ "Meta": "メタ",
+ "Apple": "アップル",
+ "Microsoft": "マイクロソフト",
+ "Amazon": "アマゾン",
+ "Facebook": "フェイスブック",
+ "NVIDIA": "エヌビディア",
+ "TSMC": "ティーエスエムシー",
+ "Tesla": "テスラ",
+ "Intel": "インテル",
+ "AMD": "エーエムディー",
+ "Qualcomm": "クアルコム",
+ "Broadcom": "ブロードコム",
+ "Oracle": "オラクル",
+ "Netflix": "ネットフリックス",
+ "Adobe": "アドビ",
+ "Motorola": "モトローラ",
+ "Mozilla": "モジラ",
+ "Mastercard": "マスターカード",
+ "McDonald’s": "マクドナルド",
+ "Midjourney": "ミッドジャーニー",
+ "Siri": "シリ",
+ "Copilot": "コパイロット",
+ "GeForce": "ジーフォース",
+ "GMO": "ジーエムオー",
+ "Y!mobile": "ワイモバイル",
+ "UQ mobile": "ユーキューモバイル",
+ "ahamo": "アハモ",
+ "GAFAM": "ガーファム",
+ "GPU": "ジーピーユー",
+ "CPU": "シーピーユー",
+ "AI": "エーアイ",
+ "IT": "アイティー",
+ "DX": "ディーエックス",
+ "VR": "ブイアール",
+ "GPS": "ジーピーエス",
+ "USB": "ユーエスビー",
+ "Web": "ウェブ",
+ "SNS": "エスエヌエス",
+ "QR": "キューアール",
+ "G7": "ジーセブン",
+ "G20": "ジートゥエンティ",
+ "COP31": "コップ31",
+ "COP30": "コップ30",
+ "COP": "コップ",
+ "NATO": "ナトー",
+ "EU": "イーユー",
+ "UNHCR": "ユーエヌエイチシーアール",
+ "WHO": "ダブリューエイチオー",
+ "UNESCO": "ユネスコ",
+ "IMF": "アイエムエフ",
+ "WTO": "ダブリューティーオー",
+ "UNICEF": "ユニセフ",
+ "IAEA": "アイエーイーエー",
+ "BRICS": "ブリックス",
+ "ASEAN": "アセアン",
+ "GDP": "ジーディーピー",
+ "CPI": "シーピーアイ",
+ "NISA": "ニーサ",
+ "GNI": "ジーエヌアイ",
+ "PMI": "ピーエムアイ",
+ "iDeCo": "イデコ",
+ "ESG": "イーエスジー",
+ "OPEC": "オペック",
+ "OECD": "オーイーシーディー",
+ "APEC": "エイペック",
+ "ILO": "アイエルオー",
+ "SDGs": "エスディージーズ",
+ "WBC": "ダブリュービーシー",
+ "F1": "エフワン",
+ "JAXA": "ジャクサ",
+ "NASA": "ナサ",
+ "ESA": "イーエスエー",
+ "JICA": "ジャイカ",
+ "SLIM": "スリム",
+ "H3ロケット": "エイチスリーロケット",
+ "H-IIAロケット": "エイチツーエーロケット",
+ "SAKE": "サケ",
+ "北海道胆振東部地震": "ほっかいどういぶりとうぶじしん",
+ "輪島市": "わじまし",
+ "輪島塗": "わじまぬり",
+ "自然の叡智": "しぜんのえいち",
+ "電子処方箋": "でんししょほうせん",
+ "備蓄米": "びちくまい",
+ "線状降水帯": "せんじょうこうすいたい",
+ "酒造好適米": "しゅぞうこうてきまい",
+ "合計特殊出生率": "ごうけいとくしゅしゅっしょうりつ",
+ "国勢調査": "こくせいちょうさ",
+ "有田焼": "ありたやき",
+ "南部鉄器": "なんぶてっき",
+ "西陣織": "にしじんおり",
+ "備前焼": "びぜんやき",
+ "胡錦濤": "こ きんとう",
+ "江沢民": "こう たくみん",
+ "李克強": "り こくきょう",
+ "温家宝": "おん かほう",
+ "蓮舫": "れんほう",
+ "黒田東彦": "くろだ はるひこ",
+ "白川方明": "しらかわ まさあき",
+ "福井俊彦": "ふくい としひこ",
+ "速水優": "はやみ まさる",
+ "高市早苗": "たかいち さなえ",
+ "石破茂": "いしば しげる",
+ "春闘": "しゅんとう",
+ "御木曳行事": "おきひきぎょうじ",
+ "御白石持行事": "おしらいしもちぎょうじ",
+ "御聴許": "ごちょうきょ",
+ "御用材": "ごようざい",
+ "御料材": "ごりょうざい",
+ "鎮地祭": "ちんちさい",
+ "上棟祭": "じょうとうさい",
+ "木曽谷": "きそだに",
+ "裏木曽": "うらきそ",
+ "上松町": "あげまつまち",
+ "御正宮": "ごしょうぐう",
+ "大御神": "おおみかみ",
+ "新宮": "にいみや",
+ "御敷地": "みしきち",
+ "御造営": "ごぞうえい",
+ "五十鈴川": "いすずがわ",
+ "崇敬者": "すうけいしゃ",
+ "特別神領民": "とくべつしんりょうみん",
+ "氏子総代": "うじこそうだい",
+ "宮司": "ぐうじ",
+ "愛子内親王": "あいこないしんのう",
+ "佳子内親王": "かこないしんのう",
+ "悠仁親王": "ひさひとしんのう",
+ "秋篠宮皇嗣": "あきしののみやこうし",
+ "同妃両殿下": "どうひりょうでんか",
+ "加冠の儀": "かかんのぎ",
+ "即位礼正殿の儀": "そくいれいせいでんのぎ",
+ "大嘗祭": "だいじょうさい",
+ "朝賀の儀": "ちょうがのぎ",
+ "立太子の礼": "りったいしのれい",
+ "徳仁": "なるひと",
+ "明仁": "あきひと",
+ "文仁": "ふみひと",
+ "裕仁": "ひろひと",
+ "嘉仁": "よしひと",
+ "彬子女王": "あきこじょおう",
+ "瑶子女王": "ようこじょおう",
+ "承子女王": "つぐこじょおう",
+ "敬宮": "としのみや",
+ "賢島": "かしこじま",
+ "答志島": "とうしじま",
+ "神島": "かみしま",
+ "菅島": "すがしま",
+ "坂手島": "さかてじま",
+ "英虞湾": "あごわん",
+ "萬古焼": "ばんこやき",
+ "紀伊山地": "きいさんち",
+ "熊野古道": "くまのこどう",
+ "洞爺湖": "とうやこ",
+ "瀬田の唐橋": "せたのからはし",
+ "錦帯橋": "きんたいきょう",
+ "渡月橋": "とげつきょう",
+ "尾鷲市": "おわせし",
+ "三浦璃来": "みうら りく",
+ "木原龍一": "きはら りゅういち",
+ "髙木美帆": "たかぎ みほ",
+ "小平奈緒": "こだいら なお",
+ "髙木菜那": "たかぎ なな",
+ "坂本花織": "さかもと かおり",
+ "荒川静香": "あらかわ しずか",
+ "大谷翔平": "おおたに しょうへい",
+ "田中希実": "たなか のぞみ",
+ "福部真子": "ふくべ まこ",
+ "寺田明日香": "てらだ あすか",
+ "山本有真": "やまもと ゆま",
+ "長嶋茂雄": "ながしま しげお",
+ "飛鳥・藤原の宮都": "あすか・ふじわらのきゅうと",
+ "日本被団協": "にほんひだんきょう",
+ "制御性T細胞": "せいぎょせいティーさいぼう",
+ "不斉自己触媒作用": "ふせいじこしょくばいさよう",
+ "麹菌": "こうじきん",
+ "末梢性免疫寛容": "まっしょうせいめんえきかんよう",
+ "金属有機構造体": "きんぞくゆうきこうぞうたい",
+ "自己触媒作用": "じこしょくばいさよう",
+ "不斉": "ふせい",
+ "御装束神宝": "おんしょうぞくしんぽう",
+ "povo": "ポヴォ"
+}};
+const newsReadingPattern=new RegExp(Object.keys(newsReadingTerms).sort((a,b)=>b.length-a.length).map(term=>{
+ const escaped=term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ return (/^[A-Za-z0-9]/.test(term)?'(?<![A-Za-z0-9])':'')+escaped+(/[A-Za-z0-9]$/.test(term)?'(?![A-Za-z0-9])':'');
+}).join('|'),'g');
+function withNewsReadings(value){
+ return value.replace(newsReadingPattern,(word,index,original)=>{
+  const after=original.slice(index+word.length);
+  if (/^[（(][ぁ-ゖァ-ヺー・／0-9\s]+[）)]/.test(after)||after.startsWith('：'+newsReadingTerms[word]+'）'))return word;
+  // Avoid a nested or redundant annotation for an abbreviation already in parentheses.
+  if (/[（(]$/.test(original.slice(0,index))&&/^[）)]/.test(after)){
+   if(word==='UNESCO'&&original.slice(0,index).endsWith('ユネスコ（'))return word;
+   return `${word}：${newsReadingTerms[word]}`;
+  }
+  // Already followed by an expansion; retain it and put the reading before it.
+  return `${word}（${newsReadingTerms[word]}）`;
+ });
+}
+// Abbreviation notes are intentionally hidden until the correct answer is selected.
+const newsAbbreviationTerms = {
+ "WHO": "World Health Organization（世界保健機関）",
+ "WTO": "World Trade Organization（世界貿易機関）",
+ "UNHCR": "United Nations High Commissioner for Refugees（国連難民高等弁務官）。事務所の正式英語名は Office of the United Nations High Commissioner for Refugees。",
+ "UNESCO": "United Nations Educational, Scientific and Cultural Organization（国連教育科学文化機関）",
+ "UNICEF": "United Nations International Children's Emergency Fund（旧称：国連国際児童緊急基金）。現在は United Nations Children's Fund（国連児童基金）だが、旧称の略称を継承。",
+ "IAEA": "International Atomic Energy Agency（国際原子力機関）",
+ "ILO": "International Labour Organization（国際労働機関）",
+ "IMF": "International Monetary Fund（国際通貨基金）",
+ "NATO": "North Atlantic Treaty Organization（北大西洋条約機構）",
+ "EU": "European Union（欧州連合）",
+ "ASEAN": "Association of Southeast Asian Nations（東南アジア諸国連合）",
+ "BRICS": "Brazil（ブラジル）、Russia（ロシア）、India（インド）、China（中国）、South Africa（南アフリカ）の頭文字。名称の由来であり、現在の全加盟国を示すものではない。",
+ "G7": "Group of Seven（主要7か国の枠組み）",
+ "G20": "Group of Twenty（主要20か国・地域の枠組みの呼称）",
+ "COP": "Conference of the Parties（締約国会議）。気候変動のニュースでは国連気候変動枠組条約の締約国会議を指す。数字は開催回数。",
+ "GDP": "Gross Domestic Product（国内総生産）",
+ "GNI": "Gross National Income（国民総所得）",
+ "CPI": "Consumer Price Index（消費者物価指数）",
+ "PMI": "Purchasing Managers’ Index（購買担当者景気指数）",
+ "NISA": "Nippon Individual Savings Account（少額投資非課税制度の愛称）",
+ "iDeCo": "individual-type Defined Contribution pension plan（個人型確定拠出年金）の一部を取った愛称。",
+ "ESG": "Environment（環境）、Social（社会）、Governance（企業統治）",
+ "OPEC": "Organization of the Petroleum Exporting Countries（石油輸出国機構）",
+ "OECD": "Organisation for Economic Co-operation and Development（経済協力開発機構）",
+ "APEC": "Asia-Pacific Economic Cooperation（アジア太平洋経済協力）",
+ "SDGs": "Sustainable Development Goals（持続可能な開発目標）",
+ "WBC": "World Baseball Classic（ワールド・ベースボール・クラシック）",
+ "F1": "Formula One（フォーミュラ1）",
+ "W杯": "World Cup（ワールドカップ）。Wは World の頭文字。",
+ "GMO": "Global Media Online（グローバルメディアオンライン）という旧社名に由来。",
+ "UQ": "Universal Quality（普遍的かつ高品質）に由来するブランド名。",
+ "AI": "Artificial Intelligence（人工知能）",
+ "IT": "Information Technology（情報技術）",
+ "ChatGPT": "Chat（対話）＋ Generative Pre-trained Transformer（生成型事前学習済みトランスフォーマー）。GPTが後半3語の頭文字。",
+ "GPU": "Graphics Processing Unit（画像処理装置）",
+ "CPU": "Central Processing Unit（中央処理装置）",
+ "AMD": "Advanced Micro Devices（アドバンスト・マイクロ・デバイセズ）",
+ "TSMC": "Taiwan Semiconductor Manufacturing Company（台湾積体電路製造）",
+ "GAFAM": "Google、Apple、Facebook（現Meta）、Amazon、Microsoft の頭文字。",
+ "DX": "Digital Transformation（デジタル変革）。Xは英語で trans- を略して表記する慣習に由来。",
+ "VR": "Virtual Reality（仮想現実）",
+ "GPS": "Global Positioning System（全地球測位システム）",
+ "USB": "Universal Serial Bus（ユニバーサル・シリアル・バス）",
+ "SNS": "Social Networking Service（ソーシャル・ネットワーキング・サービス）",
+ "QR": "Quick Response（素早い応答）。QRコードの名称の由来。",
+ "JAXA": "Japan Aerospace Exploration Agency（宇宙航空研究開発機構）",
+ "NASA": "National Aeronautics and Space Administration（米国航空宇宙局）",
+ "ESA": "European Space Agency（欧州宇宙機関）",
+ "JICA": "Japan International Cooperation Agency（国際協力機構）",
+ "SLIM": "Smart Lander for Investigating Moon（小型月着陸実証機）"
+};
+const newsAbbreviationPattern = new RegExp('(?<![A-Za-z0-9])(?:'+Object.keys(newsAbbreviationTerms).filter(k=>k!=='COP').sort((a,b)=>b.length-a.length).join('|')+'|COP(?:[0-9]+)?)(?![A-Za-z0-9])','g');
+function newsAbbreviationNotes(q){
+ const texts=[q.question,q.answer,q.explanation,...(q.options||[])];
+ const found=new Map();
+ for(const value of texts){
+  for(const match of value.matchAll(newsAbbreviationPattern)){
+   const word=match[0],key=/^COP[0-9]*$/.test(word)?'COP':word;
+   if(!found.has(key))found.set(key,word);
+  }
+ }
+ const notes=[...found].map(([key,word])=>{
+  const label=key==='UQ'?'UQ（ユーキュー）':key==='W杯'?'W杯（ワールドカップ）':withNewsReadings(word);
+  return label+'：'+newsAbbreviationTerms[key];
+ });
+ return notes.length?'\n\n略称・名称の内訳\n'+notes.join('\n\n'):'';
+}
+function displayQuizText(q,value){return q.category==='news'?withNewsReadings(value):(q.category==='yoji'||q.category==='kanyou')?value:withReadings(value);}
+
 // Editorial categories for selecting plausible distractors (not official classifications).
 const relatedGroups=[
  ['歳旦祭','元始祭','建国記念祭','天長祭'],
@@ -179,6 +471,38 @@ function mixedPool(pool){
  }
  return selected;
 }
+// 時事編：固定の分野配分とランダム抽出。前問の答えがヒントにならないようにする。
+const NEWS_QUOTAS = [['国内・社会',5],['国際情勢',4],['政治・経済',5],['神宮・皇室・三重県',6],['スポーツ',4],['IT・デジタル',4],['科学・文化',2]];
+function newsKey(s){return String(s||'').normalize('NFKC').replace(/\([ぁ-ゖー・／\/\s]+\)/g,'').trim();}
+function newsContains(text,value){const v=newsKey(value);return v.length>=3&&newsKey(text).includes(v);}
+function generateNews(count){
+ for(let trial=0;trial<200;trial++){
+  const left=new Map(NEWS_QUOTAS),used=new Set(),usedAnswers=new Set(),result=[],seen=new Map();
+  while(result.length<TOTAL){
+   const prev=result.at(-1);
+   const cats=shuffle([...left.keys()].filter(k=>left.get(k)>0&&(!prev||k!==prev.type)));
+   let chosen=null;
+   for(const cat of cats){
+    const candidates=shuffle(news.filter(q=>q.type===cat&&!used.has(q.id)&&!usedAnswers.has(newsKey(q.answer))));
+    const priority=new Map(candidates.map(q=>[q.id,Math.random()**(q.recent?0.45:1)]));
+    // Prefer fresh subject groups during a round, but allow distant repeats.
+    candidates.sort((a,b)=>(seen.get(a.series)||0)-(seen.get(b.series)||0)||priority.get(b.id)-priority.get(a.id));
+    for(const q of candidates){
+     if(prev&&(q.series===prev.series||prev.options.some(v=>newsKey(v)===newsKey(q.answer))||newsContains(prev.question+' '+prev.explanation+newsAbbreviationNotes(prev),q.answer)||newsContains(q.question,prev.answer)))continue;
+     const wrong=shuffle(q.wrong.filter(v=>!prev||newsKey(v)!==newsKey(prev.answer))).slice(0,count-1);
+     if(wrong.length!==count-1)continue;
+     chosen={...q,options:shuffle([q.answer,...wrong])};break;
+    }
+    if(chosen)break;
+   }
+   if(!chosen)break;
+   result.push(chosen);used.add(chosen.id);usedAnswers.add(newsKey(chosen.answer));seen.set(chosen.series,(seen.get(chosen.series)||0)+1);left.set(chosen.type,left.get(chosen.type)-1);
+  }
+  if(result.length===TOTAL)return result;
+ }
+ return null;
+}
+
 let questions=[],pos=0,score=0,attempted=false,solved=false,markTimer;
 function screen(id){for(const x of ['splash','start','quiz','result'])$(x).hidden=x!==id;window.scrollTo(0,0);}
 function mark(correct){clearTimeout(markTimer);const el=$('mark');el.innerHTML=correct?'<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#c43d31" stroke-width="9"/></svg>':'<svg viewBox="0 0 100 100"><path d="M20 20L80 80M80 20L20 80" stroke="#345e9a" stroke-width="9" stroke-linecap="round"/></svg>';el.hidden=false;markTimer=setTimeout(()=>{el.hidden=true},850);}
@@ -240,9 +564,10 @@ function makeQuestion(q,count,previous=null,prepared=null){
  if(q.type==='趣旨 → 祭典名'&&mentionsFestival(q.question))throw new Error('問題文に祭典名が含まれています。');
  return {...q,options};
 }
-function render(){const q=questions[pos];attempted=false;solved=false;$('mark').hidden=true;$('counter').textContent=`第 ${pos+1} 問 / ${TOTAL} 問`;$('progress').value=pos+1;$('type').textContent=q.type||'時事問題';$('question').textContent=(q.category==='yoji'||q.category==='kanyou')?q.question:withReadings(q.question);$('question').style.whiteSpace='pre-line';$('feedback').hidden=true;$('explanation').hidden=true;$('next').hidden=true;$('answers').replaceChildren();for(const opt of q.options){const button=document.createElement('button');button.type='button';button.className='answer';button.textContent=(q.category==='yoji'||q.category==='kanyou')?opt:withReadings(opt);button.addEventListener('click',()=>answer(button,opt));$('answers').append(button);}window.scrollTo(0,0);$('question').focus({preventScroll:true});}
+function render(){const q=questions[pos];attempted=false;solved=false;$('mark').hidden=true;$('counter').textContent=`第 ${pos+1} 問 / ${TOTAL} 問`;$('progress').value=pos+1;$('type').textContent=q.type||'時事問題';$('question').textContent=displayQuizText(q,q.question);$('question').style.whiteSpace='pre-line';$('feedback').hidden=true;$('explanation').hidden=true;$('next').hidden=true;$('answers').replaceChildren();for(const opt of q.options){const button=document.createElement('button');button.type='button';button.className='answer';button.textContent=displayQuizText(q,opt);button.addEventListener('click',()=>answer(button,opt));$('answers').append(button);}window.scrollTo(0,0);$('question').focus({preventScroll:true});}
 // Reading notes are display-only; never used as answer keys or distractors.
 function explanationText(q){
+ if(q.category==='news')return '解説\n'+withNewsReadings(q.explanation)+newsAbbreviationNotes(q);
  if(q.category==='yoji'||q.category==='kanyou')return '解説\n'+q.explanation;
  if(q.category==='shokukai')return withReadings('解説\n'+q.explanation);
  const notes=[];
@@ -256,9 +581,8 @@ function explanationText(q){
 }
 function answer(button,opt){if(solved||button.disabled)return;const q=questions[pos];const ok=opt===q.answer;mark(ok);const f=$('feedback');f.hidden=false;f.className=ok?'correct':'wrong';f.textContent=ok?'正解！':'不正解。もう一度選んでください。';if(!ok){attempted=true;button.disabled=true;button.classList.add('wrong');return;}solved=true;if(!attempted)score++;button.classList.add('correct');for(const b of $('answers').children)b.disabled=true;$('explanation').textContent=explanationText(q);$('explanation').hidden=false;$('next').textContent=pos===TOTAL-1?'結果を見る':'次の問題へ';$('next').hidden=false;}
 $('enter').addEventListener('click',()=>screen('start'));
-$('startQuiz').addEventListener('click',()=>{const mode=document.querySelector('input[name=mode]:checked').value;const count=Number(document.querySelector('input[name=count]:checked').value);if(mode==='yoji'||mode==='kanyou'){const label=mode==='yoji'?'四字熟語':'慣用句';let selected;try{selected=(mode==='yoji'?window.YojiQuiz:window.KanyouQuiz).generate(count);}catch(error){console.error(error);}if(!selected){alert(label+'の問題を作成できませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=label+'編';screen('quiz');render();return;}const pool=(mode==='matsuri'?[...bank(),...window.SUPPLEMENT,...window.SHOKUKAI]:news).filter(q=>wrongOptions(q,count)!==null);if(pool.length<TOTAL){alert('問題が30問に達していません。');return;}let selected=null;for(let i=0;i<100&&!selected;i++)selected=selectQuestions(mode==='matsuri'?mixedPool(pool):pool,TOTAL,count);if(!selected){alert('直前の問題がヒントにならない出題順を作れませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=mode==='matsuri'?'祭編':'時事編';screen('quiz');render();});
+$('startQuiz').addEventListener('click',()=>{const mode=document.querySelector('input[name=mode]:checked').value;const count=Number(document.querySelector('input[name=count]:checked').value);if(mode==='news'){const selected=generateNews(count);if(!selected){alert('時事編の問題を作成できませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent='時事編';screen('quiz');render();return;}if(mode==='yoji'||mode==='kanyou'){const label=mode==='yoji'?'四字熟語':'慣用句';let selected;try{selected=(mode==='yoji'?window.YojiQuiz:window.KanyouQuiz).generate(count);}catch(error){console.error(error);}if(!selected){alert(label+'の問題を作成できませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=label+'編';screen('quiz');render();return;}const pool=(mode==='matsuri'?[...bank(),...window.SUPPLEMENT,...window.SHOKUKAI]:news).filter(q=>wrongOptions(q,count)!==null);if(pool.length<TOTAL){alert('問題が30問に達していません。');return;}let selected=null;for(let i=0;i<100&&!selected;i++)selected=selectQuestions(mode==='matsuri'?mixedPool(pool):pool,TOTAL,count);if(!selected){alert('直前の問題がヒントにならない出題順を作れませんでした。');return;}questions=selected;pos=0;score=0;$('modeLabel').textContent=mode==='matsuri'?'祭編':'時事編';screen('quiz');render();});
 $('next').addEventListener('click',()=>{if(!solved)return;if(pos===TOTAL-1){$('score').textContent=score;$('rate').textContent=`一発正解率 ${Math.round(score/TOTAL*100)}%`;$('mark').hidden=true;screen('result');}else{pos++;render();}});
 $('retry').addEventListener('click',()=>screen('start'));
-// 時事編の学習形式が決まるまで選択不可。
 screen('splash');
 window.QUIZ_READY=true;
